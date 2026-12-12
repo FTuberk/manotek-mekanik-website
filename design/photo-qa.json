@@ -1,0 +1,227 @@
+[
+  {
+    "width": 320,
+    "page": "index.html",
+    "cta": {
+      "bottom": 615,
+      "height": 48
+    },
+    "overflow": 0,
+    "photoCount": 9,
+    "visibleBroken": []
+  },
+  {
+    "width": 320,
+    "page": "kurumsal.html",
+    "cover": "http://127.0.0.1:5181/images/sector-industrial-portrait-480.webp",
+    "cta": null,
+    "overflow": 0,
+    "photoCount": 2,
+    "visibleBroken": []
+  },
+  {
+    "width": 320,
+    "page": "uzmanliklar.html",
+    "cta": null,
+    "overflow": 0,
+    "photoCount": 4,
+    "visibleBroken": []
+  },
+  {
+    "width": 320,
+    "page": "sektorler.html",
+    "cover": "http://127.0.0.1:5181/images/sector-commercial-portrait-480.webp",
+    "cta": null,
+    "overflow": 0,
+    "photoCount": 6,
+    "visibleBroken": []
+  },
+  {
+    "width": 320,
+    "page": "iletisim.html",
+    "cta": null,
+    "overflow": 0,
+    "photoCount": 0,
+    "visibleBroken": []
+  },
+  {
+    "width": 390,
+    "page": "index.html",
+    "cta": {
+      "bottom": 719,
+      "height": 48
+    },
+    "overflow": 0,
+    "photoCount": 9,
+    "visibleBroken": []
+  },
+  {
+    "width": 390,
+    "page": "kurumsal.html",
+    "cover": "http://127.0.0.1:5181/images/sector-industrial-portrait-480.webp",
+    "cta": null,
+    "overflow": 0,
+    "photoCount": 2,
+    "visibleBroken": []
+  },
+  {
+    "width": 390,
+    "page": "uzmanliklar.html",
+    "cta": null,
+    "overflow": 0,
+    "photoCount": 4,
+    "visibleBroken": []
+  },
+  {
+    "width": 390,
+    "page": "sektorler.html",
+    "cover": "http://127.0.0.1:5181/images/sector-commercial-portrait-480.webp",
+    "cta": null,
+    "overflow": 0,
+    "photoCount": 6,
+    "visibleBroken": []
+  },
+  {
+    "width": 390,
+    "page": "iletisim.html",
+    "cta": null,
+    "overflow": 0,
+    "photoCount": 0,
+    "visibleBroken": []
+  },
+  {
+    "width": 768,
+    "page": "index.html",
+    "cta": {
+      "bottom": 904,
+      "height": 56
+    },
+    "overflow": 0,
+    "photoCount": 9,
+    "visibleBroken": []
+  },
+  {
+    "width": 768,
+    "page": "kurumsal.html",
+    "cover": "http://127.0.0.1:5181/images/sector-industrial-portrait-800.webp",
+    "cta": null,
+    "overflow": 0,
+    "photoCount": 2,
+    "visibleBroken": []
+  },
+  {
+    "width": 768,
+    "page": "uzmanliklar.html",
+    "cta": null,
+    "overflow": 0,
+    "photoCount": 4,
+    "visibleBroken": []
+  },
+  {
+    "width": 768,
+    "page": "sektorler.html",
+    "cover": "http://127.0.0.1:5181/images/sector-commercial-portrait-800.webp",
+    "cta": null,
+    "overflow": 0,
+    "photoCount": 6,
+    "visibleBroken": []
+  },
+  {
+    "width": 768,
+    "page": "iletisim.html",
+    "cta": null,
+    "overflow": 0,
+    "photoCount": 0,
+    "visibleBroken": []
+  },
+  {
+    "width": 1024,
+    "page": "index.html",
+    "cta": {
+      "bottom": 636,
+      "height": 56
+    },
+    "overflow": 0,
+    "photoCount": 9,
+    "visibleBroken": []
+  },
+  {
+    "width": 1024,
+    "page": "kurumsal.html",
+    "cover": "http://127.0.0.1:5181/images/sector-industrial-wide-1600.webp",
+    "cta": null,
+    "overflow": 0,
+    "photoCount": 2,
+    "visibleBroken": []
+  },
+  {
+    "width": 1024,
+    "page": "uzmanliklar.html",
+    "cta": null,
+    "overflow": 0,
+    "photoCount": 4,
+    "visibleBroken": []
+  },
+  {
+    "width": 1024,
+    "page": "sektorler.html",
+    "cover": "http://127.0.0.1:5181/images/sector-commercial-wide-1600.webp",
+    "cta": null,
+    "overflow": 0,
+    "photoCount": 6,
+    "visibleBroken": []
+  },
+  {
+    "width": 1024,
+    "page": "iletisim.html",
+    "cta": null,
+    "overflow": 0,
+    "photoCount": 0,
+    "visibleBroken": []
+  },
+  {
+    "width": 1440,
+    "page": "index.html",
+    "cta": {
+      "bottom": 868,
+      "height": 56
+    },
+    "overflow": 0,
+    "photoCount": 9,
+    "visibleBroken": []
+  },
+  {
+    "width": 1440,
+    "page": "kurumsal.html",
+    "cover": "http://127.0.0.1:5181/images/sector-industrial-wide-1600.webp",
+    "cta": null,
+    "overflow": 0,
+    "photoCount": 2,
+    "visibleBroken": []
+  },
+  {
+    "width": 1440,
+    "page": "uzmanliklar.html",
+    "cta": null,
+    "overflow": 0,
+    "photoCount": 4,
+    "visibleBroken": []
+  },
+  {
+    "width": 1440,
+    "page": "sektorler.html",
+    "cover": "http://127.0.0.1:5181/images/sector-commercial-wide-1600.webp",
+    "cta": null,
+    "overflow": 0,
+    "photoCount": 6,
+    "visibleBroken": []
+  },
+  {
+    "width": 1440,
+    "page": "iletisim.html",
+    "cta": null,
+    "overflow": 0,
+    "photoCount": 0,
+    "visibleBroken": []
+  }
+]

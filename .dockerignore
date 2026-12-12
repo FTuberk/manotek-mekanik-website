@@ -1,0 +1,14 @@
+node_modules
+dist
+.git
+.gitignore
+.netlify
+.DS_Store
+design
+*.md
+netlify.toml
+Dockerfile
+.dockerignore
+.env
+.env.*
+!.env.example

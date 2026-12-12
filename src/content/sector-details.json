@@ -1,0 +1,37 @@
+[
+  {
+    "id": "endustriyel",
+    "paragraphs": [
+      "Proses ısı yükleri, egzoz gereksinimleri ve vardiya düzeni: sistemi üretimin ritmine göre kuruyoruz.",
+      "Üretim ve depolama alanlarında mekanik sistemleri prosesin ayrılmaz bir parçası olarak ele alıyoruz. Ekipman ısı yükleri, egzoz gereksinimleri ve vardiya düzeni üzerinden kapasiteyi, hava dağılımını ve çalışma senaryolarını belirliyoruz."
+    ]
+  },
+  {
+    "id": "ticari",
+    "paragraphs": [
+      "Gün boyunca değişen kullanıcı yoğunluğuna, kısmi yükte verimli ve esnek kontrol senaryolarıyla yanıt veriyoruz.",
+      "Ticari yapılarda kullanıcı yoğunluğu gün ve mevsim içinde belirgin biçimde değişir. Sistem seçiminde ve kontrol senaryolarında bu değişimi esas alıyor; kısmi yük performansını, uzun işletme saatlerini ve bakım erişimini birlikte değerlendiriyoruz."
+    ]
+  },
+  {
+    "id": "ofis",
+    "paragraphs": [
+      "Bölgesel kontrol, yeterli taze hava ve düşük ses seviyesiyle odaklanmayı destekleyen bir çalışma iklimi kuruyoruz.",
+      "Ofislerde iklimlendirme ve havalandırmayı kullanım yoğunluğuna ve mekân kurgusuna göre bölgelere ayırıyoruz. Kontrol bölgelerini, hava dağılımını ve ekipman konumlarını çalışma alanlarının konfor ve akustik gereksinimleriyle birlikte koordine ediyoruz."
+    ]
+  },
+  {
+    "id": "saglik",
+    "paragraphs": [
+      "Basınç kademeleri, filtrasyon ve hava akış yönleriyle her mekânın işlevine göre tanımlanmış hijyen koşulları sağlıyoruz.",
+      "Sağlık yapılarında her mekânın işlevini ve teknik gereksinimlerini ayrı ayrı tanımlıyoruz. Hava akış yönlerini, basınç kademelerini, filtrasyonu ve tesisat yerleşimini proje gereksinimleri doğrultusunda koordine ediyoruz."
+    ]
+  },
+  {
+    "id": "konut",
+    "paragraphs": [
+      "Sessiz çalışan, bakımı kolay ve işletme maliyeti öngörülebilir sistemlerle uzun ömürlü bir yaşam konforu hedefliyoruz.",
+      "Konut projelerinde cihaz konumlarını, tesisat güzergâhlarını ve yalıtım detaylarını yaşam alanlarını bölmeyecek biçimde planlıyoruz. Ses ve titreşim kontrolünü, bakım erişimini ve işletme maliyetlerini tasarımın başından itibaren hesaba katıyoruz."
+    ]
+  }
+]

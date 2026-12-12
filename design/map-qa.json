@@ -1,0 +1,42 @@
+[
+  {
+    "columns": "259px",
+    "mapHeight": 380,
+    "mapWidth": 259,
+    "overflow": 0,
+    "routeHeight": 54,
+    "width": 320
+  },
+  {
+    "columns": "329px",
+    "mapHeight": 380,
+    "mapWidth": 329,
+    "overflow": 0,
+    "routeHeight": 54,
+    "width": 390
+  },
+  {
+    "columns": "658.844px",
+    "mapHeight": 420,
+    "mapWidth": 658.84375,
+    "overflow": 0,
+    "routeHeight": 54,
+    "width": 768
+  },
+  {
+    "columns": "301.531px 603.078px",
+    "mapHeight": 560,
+    "mapWidth": 603.078125,
+    "overflow": 0,
+    "routeHeight": 54,
+    "width": 1024
+  },
+  {
+    "columns": "426.328px 852.664px",
+    "mapHeight": 560,
+    "mapWidth": 852.6640625,
+    "overflow": 0,
+    "routeHeight": 54,
+    "width": 1440
+  }
+]

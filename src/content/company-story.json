@@ -1,0 +1,134 @@
+[
+  {
+    "id": "who",
+    "title": "İzmir merkezli mühendislik ve uygulama.",
+    "blocks": [
+      {
+        "tag": "p",
+        "text": "Manotek Mekanik; ısıtma, soğutma, havalandırma, mekanik tesisat ve enerji sistemlerinde projelendirme, uygulama ve devreye alma hizmetleri sunar. İzmir merkezli ekibimizle Ege Bölgesi başta olmak üzere Türkiye genelindeki projelerde görev alıyoruz."
+      },
+      {
+        "tag": "p",
+        "text": "Tasarımı ve saha uygulamasını tek bir sorumluluk zinciri olarak yönetiyoruz. Ekipman seçimi, yerleşim ve montaj kararlarını proje gereksinimleriyle uyumlu hâle getiriyor; disiplinler arası koordinasyonla sahadaki belirsizliği en aza indiriyoruz."
+      }
+    ]
+  },
+  {
+    "id": "how",
+    "title": "Her aşamada teknik tutarlılık.",
+    "blocks": [
+      {
+        "tag": "h3",
+        "text": "Hesaba dayalı tasarım"
+      },
+      {
+        "tag": "p",
+        "text": "Isı yüklerini, hava debilerini ve basınç kayıplarını hesaplıyor; ekipman kapasitelerini varsayımlara değil, bu verilere dayandırıyoruz."
+      },
+      {
+        "tag": "h3",
+        "text": "Mimariyle uyumlu yerleşim"
+      },
+      {
+        "tag": "p",
+        "text": "Kanal ve boru güzergâhlarını tavan yüksekliği, şaftlar ve taşıyıcı sistemle birlikte çözüyor; montaj ve bakım payını tasarım aşamasında ayırıyoruz."
+      },
+      {
+        "tag": "h3",
+        "text": "Kısmi yükte verimlilik"
+      },
+      {
+        "tag": "p",
+        "text": "Mekanik sistemler yılın büyük bölümünü kısmi yükte çalışarak geçirir. Seçimlerde tam yük değerlerinin yanında kısmi yük performansını ve gerçek çalışma senaryolarını esas alıyoruz."
+      },
+      {
+        "tag": "h3",
+        "text": "Bakım ve işletme erişimi"
+      },
+      {
+        "tag": "p",
+        "text": "Bakım erişimini, filtre değişim alanlarını ve ölçüm noktalarını projede tanımlıyoruz. Günlük işletme ve bakım ihtiyaçları, tasarımın ilk gününden itibaren onun bir parçasıdır."
+      },
+      {
+        "tag": "h3",
+        "text": "Disiplinler arası koordinasyon"
+      },
+      {
+        "tag": "p",
+        "text": "Mimari, statik ve elektrik projeleriyle yerleşimi koordine ediyor; güzergâh ve ekipman çakışmalarını uygulama başlamadan çözüyoruz."
+      },
+      {
+        "tag": "h3",
+        "text": "Test ve devreye alma"
+      },
+      {
+        "tag": "p",
+        "text": "Test, ölçüm ve dengeleme çalışmalarını yürütüyor; sonuçları raporlayarak sistemleri işletme ekibine kontrollü biçimde devrediyoruz."
+      }
+    ]
+  },
+  {
+    "id": "cap",
+    "title": "Tasarımdan işletmeye kesintisiz süreç.",
+    "blocks": [
+      {
+        "tag": "p",
+        "text": "Projenin ihtiyacına göre projelendirme, koordinasyon, uygulama ve devreye alma hizmetlerini birlikte ya da ayrı kapsamlar hâlinde üstleniyoruz. Her aşamanın çıktısı, bir sonrakinin güvenilir girdisidir."
+      },
+      {
+        "tag": "dt",
+        "text": "Projelendirme"
+      },
+      {
+        "tag": "dd",
+        "text": "Isı kazancı ve kaybı hesapları, sistem seçimi, ekipman kapasiteleri, kanal ve boru boyutlandırması, uygulama projeleri."
+      },
+      {
+        "tag": "dt",
+        "text": "Koordinasyon"
+      },
+      {
+        "tag": "dd",
+        "text": "Mimari, statik ve elektrik projeleriyle güzergâh ve şaft koordinasyonu; uygulama öncesi çakışma kontrolü."
+      },
+      {
+        "tag": "dt",
+        "text": "Uygulama"
+      },
+      {
+        "tag": "dd",
+        "text": "Saha yönetimi, imalat ve montaj denetimi, malzeme onay süreçleri ve iş programı takibi."
+      },
+      {
+        "tag": "dt",
+        "text": "Devreye alma"
+      },
+      {
+        "tag": "dd",
+        "text": "Test, ayar ve dengeleme ölçümleri; raporlama ve işletme ekibine kontrollü devir."
+      },
+      {
+        "tag": "dt",
+        "text": "Enerji"
+      },
+      {
+        "tag": "dd",
+        "text": "Tüketim analizi, fotovoltaik üretim değerlendirmesi ve ısı geri kazanım fırsatlarının belirlenmesi."
+      }
+    ]
+  },
+  {
+    "id": "region",
+    "title": "İzmir’den proje ve saha koordinasyonu.",
+    "blocks": [
+      {
+        "tag": "p",
+        "text": "Endüstriyel tesislerden ticari ve konut yapılarına uzanan farklı kullanım senaryolarında, mekanik sistemleri projenin işletme ihtiyaçlarına göre şekillendiriyoruz."
+      },
+      {
+        "tag": "p",
+        "text": "İzmir merkezli çalışma yapımızla proje koordinasyonunu, saha takibini ve devreye almayı birbirine bağlı tek bir süreç olarak yönetiyoruz."
+      }
+    ]
+  }
+]

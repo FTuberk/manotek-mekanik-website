@@ -1,0 +1,83 @@
+{
+  "exp-hvac": {
+    "photographer": "Valyri Bosserman",
+    "source": "https://unsplash.com/photos/industrial-machinery-with-large-pipes-against-a-modern-glass-building-yK_1SeUSEVg",
+    "download": "https://images.unsplash.com/photo-1780198052033-d41b387e3230",
+    "license": "Unsplash License (ücretsiz, Unsplash+ değil)",
+    "license_url": "https://unsplash.com/license",
+    "downloads_at_selection": 152,
+    "reviewed": "2026-11-11"
+  },
+  "exp-ventilation": {
+    "photographer": "Steve Pancrate",
+    "source": "https://unsplash.com/photos/a-close-up-view-of-a-metal-object-cI-2N2bV6Lo",
+    "download": "https://images.unsplash.com/photo-1645533920626-06e2b9186f43",
+    "license": "Unsplash License (ücretsiz, Unsplash+ değil)",
+    "license_url": "https://unsplash.com/license",
+    "downloads_at_selection": 2160,
+    "reviewed": "2026-11-11"
+  },
+  "exp-mechanical": {
+    "photographer": "Jan Huber",
+    "source": "https://unsplash.com/photos/industrial-pipes-with-black-handwheels-lxsV5m4qFyM",
+    "download": "https://images.unsplash.com/photo-1793651979489-7bea6df54be6",
+    "license": "Unsplash License (ücretsiz, Unsplash+ değil)",
+    "license_url": "https://unsplash.com/license",
+    "downloads_at_selection": 11,
+    "reviewed": "2026-11-11"
+  },
+  "exp-energy": {
+    "photographer": "Bernd Dittrich",
+    "source": "https://unsplash.com/photos/a-large-array-of-blue-and-white-tiles-O6t9RkVkjNE",
+    "download": "https://images.unsplash.com/photo-1726795867801-63c0a37b80c6",
+    "license": "Unsplash License (ücretsiz, Unsplash+ değil)",
+    "license_url": "https://unsplash.com/license",
+    "downloads_at_selection": 907,
+    "reviewed": "2026-11-11"
+  },
+  "sector-industrial": {
+    "photographer": "Craftsman Concrete Floors",
+    "source": "https://unsplash.com/photos/empty-modern-warehouse-interior-with-polished-concrete-floor-3lkaszxWfGc",
+    "download": "https://images.unsplash.com/photo-1771530789155-b1f03fbf82b5",
+    "license": "Unsplash License (ücretsiz, Unsplash+ değil)",
+    "license_url": "https://unsplash.com/license",
+    "downloads_at_selection": 2654,
+    "reviewed": "2026-11-11"
+  },
+  "sector-commercial": {
+    "photographer": "Sina Neshat",
+    "source": "https://unsplash.com/photos/modern-building-interior-with-curved-glass-windows-ZWf1OffIDvo",
+    "download": "https://images.unsplash.com/photo-1765811998539-22fdb946f3be",
+    "license": "Unsplash License (ücretsiz, Unsplash+ değil)",
+    "license_url": "https://unsplash.com/license",
+    "downloads_at_selection": 113,
+    "reviewed": "2026-11-11"
+  },
+  "sector-office": {
+    "photographer": "Craig Lovelidge",
+    "source": "https://unsplash.com/photos/an-empty-conference-room-with-desks-and-chairs-bV5dFLEYecM",
+    "download": "https://images.unsplash.com/photo-1637665599155-abfcf9fc3f78",
+    "license": "Unsplash License (ücretsiz, Unsplash+ değil)",
+    "license_url": "https://unsplash.com/license",
+    "downloads_at_selection": 1913,
+    "reviewed": "2026-11-11"
+  },
+  "sector-health": {
+    "photographer": "Arturo Esparza",
+    "source": "https://unsplash.com/photos/a-long-hallway-with-a-row-of-chairs-next-to-a-wall-ruHzyEwwZgo",
+    "download": "https://images.unsplash.com/photo-1719934398679-d764c1410770",
+    "license": "Unsplash License (ücretsiz, Unsplash+ değil)",
+    "license_url": "https://unsplash.com/license",
+    "downloads_at_selection": 4322,
+    "reviewed": "2026-11-11"
+  },
+  "sector-residential": {
+    "photographer": "Marvin Alexander Avila",
+    "source": "https://unsplash.com/photos/modern-apartment-building-with-curved-balconies-vbHj0dVJC2A",
+    "download": "https://images.unsplash.com/photo-1791188212443-46c4cc02debd",
+    "license": "Unsplash License (ücretsiz, Unsplash+ değil)",
+    "license_url": "https://unsplash.com/license",
+    "downloads_at_selection": 23,
+    "reviewed": "2026-11-11"
+  }
+}
