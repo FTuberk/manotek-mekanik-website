@@ -4265,3 +4265,159 @@ main:focus {
   position: relative;
   min-width: 0;
 }
+
+/* Hızlı iletişim: sağ altta sabit WhatsApp ve arama düğmeleri. */
+.quick-contact {
+  position: fixed;
+  right: max(20px, env(safe-area-inset-right));
+  bottom: max(20px, env(safe-area-inset-bottom));
+  z-index: 150;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.quick-contact__btn {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  isolation: isolate;
+  box-shadow:
+    0 12px 28px -14px #0b1f3b8c,
+    0 3px 8px -3px #0b1f3b40;
+  transition:
+    transform 0.45s var(--ease),
+    box-shadow 0.45s var(--ease),
+    background-color 0.3s;
+}
+/* İç parıltı: düz renk yerine hafif hacimli, rafine yüzey. */
+.quick-contact__btn::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  border-radius: inherit;
+  background: linear-gradient(160deg, #ffffff2e, #ffffff00 55%);
+}
+.quick-contact__btn svg {
+  width: 28px;
+  height: 28px;
+}
+.quick-contact__btn--wa {
+  background-color: #25d366;
+  color: #fff;
+}
+.quick-contact__btn--call {
+  background-color: var(--navy);
+  color: var(--on-dark);
+  /* Lacivert alt bilgi üzerinde de seçilsin: ince açık halka. */
+  box-shadow:
+    inset 0 0 0 1.5px #f4ede347,
+    0 12px 28px -14px #0b1f3b8c,
+    0 3px 8px -3px #0b1f3b40;
+}
+.quick-contact__btn--call svg {
+  width: 25px;
+  height: 25px;
+}
+.quick-contact__label {
+  position: absolute;
+  right: calc(100% + 14px);
+  top: 50%;
+  padding: 8px 14px;
+  border-radius: 999px;
+  background: var(--navy);
+  color: var(--on-dark);
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 1.2;
+  letter-spacing: 0.01em;
+  white-space: nowrap;
+  box-shadow: 0 10px 24px -14px #0b1f3b99;
+  opacity: 0;
+  pointer-events: none;
+  transform: translate(8px, -50%);
+  transition:
+    opacity 0.3s,
+    transform 0.45s var(--ease);
+}
+.quick-contact__btn:focus-visible {
+  outline: 2px solid var(--steel);
+  outline-offset: 4px;
+}
+@media (hover: hover) {
+  .quick-contact__btn:hover {
+    transform: translateY(-3px);
+  }
+  .quick-contact__btn--wa:hover {
+    background-color: #1ebe5d;
+  }
+  .quick-contact__btn--call:hover {
+    background-color: var(--navy-2);
+  }
+  .quick-contact__btn:hover .quick-contact__label,
+  .quick-contact__btn:focus-visible .quick-contact__label {
+    opacity: 1;
+    transform: translate(0, -50%);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .quick-contact__btn,
+  .quick-contact__label {
+    transition: none;
+  }
+}
+/* Ana sahnedeki hareket düğmesi hızlı iletişimin soluna alınır. */
+.xray.is-live .motion-toggle:not([hidden]) {
+  right: calc(var(--gutter) + 72px);
+}
+@media (max-width: 800px) {
+  .quick-contact {
+    right: max(14px, env(safe-area-inset-right));
+    bottom: max(14px, env(safe-area-inset-bottom));
+    gap: 8px;
+  }
+  .quick-contact__btn {
+    width: 50px;
+    height: 50px;
+  }
+  .quick-contact__btn svg {
+    width: 26px;
+    height: 26px;
+  }
+  .quick-contact__btn--call svg {
+    width: 23px;
+    height: 23px;
+  }
+  .xray.is-live .motion-toggle:not([hidden]) {
+    right: 78px;
+  }
+  /* Sayfa sonunda düğmeler alt bilginin üstüne binmesin. */
+  .endnote {
+    padding-bottom: 132px;
+  }
+}
+
+/* Telefon ve e-posta: alt bilgi ve iletişim kartı. */
+.endnote__contact {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin-top: 14px;
+}
+.office-location__contact {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin: 18px 0 4px;
+}
+.office-location__contact a {
+  width: fit-content;
+  border-bottom: 1px solid var(--line-strong);
+  transition: border-color 0.3s;
+}
+.office-location__contact a:hover {
+  border-color: var(--navy);
+}

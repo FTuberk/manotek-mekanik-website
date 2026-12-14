@@ -24,7 +24,12 @@ export const company = {
   country: 'TR',
 
   // --- İletişim ------------------------------------------------------------
-  email: '',                  // TODO: kurumsal e-posta adresi eklenince yazın
+  email: 'info@manotekmekanik.com',
+  /** Görünen biçim ve arama/WhatsApp için uluslararası biçim (yalnız rakam). */
+  phone: '+90 545 502 40 20',
+  phoneE164: '+905455024020',
+  whatsapp: '905455024020',
+  whatsappText: 'Merhaba, Manotek Mekanik web sitesi üzerinden ulaşıyorum.',
   addressLines: ['Halkapınar Mh. 1202/1 Sk. No:69/508', 'Konak / İzmir'],
   district: 'Konak',
   postalCode: '',
@@ -40,12 +45,15 @@ export const company = {
   instagram: '',
 
   /**
-   * İletişim formunun POST adresi.
-   * Boşken form görünür ve doğrulama çalışır ancak başarı yanılsaması üretmez.
-   * VITE_CONTACT_FORM_ENDPOINT tanımlandığında arayüzü değiştirmeden fetch ile
-   * devreye girer.
+   * İletişim formunun POST adresi. Varsayılan: FormSubmit, talepleri doğrudan
+   * info@ adresine e-posta olarak iletir (ücretsiz, hesap gerektirmez).
+   * İlk gönderimde FormSubmit info@ adresine bir etkinleştirme e-postası yollar;
+   * bağlantı onaylanana kadar talepler teslim edilmez.
+   * Başka bir servis için: VITE_CONTACT_FORM_ENDPOINT=https://...
    */
-  contactFormEndpoint: import.meta.env?.VITE_CONTACT_FORM_ENDPOINT || '',
+  contactFormEndpoint:
+    import.meta.env?.VITE_CONTACT_FORM_ENDPOINT ||
+    'https://formsubmit.co/ajax/info@manotekmekanik.com',
 
   // --- Site ----------------------------------------------------------------
   // Birincil adres: www olmayan alan adı. www.manotekmekanik.com buraya 301 ile yönlenir.
@@ -63,7 +71,7 @@ export const company = {
    * Hukuki metinlerin son güncellenme tarihi (YYYY-AA-GG).
    * Metinler hukuk danışmanınızca gözden geçirildiğinde bu tarihi güncelleyin.
    */
-  legalUpdated: '2026-09-17'
+  legalUpdated: '2026-12-14'
 };
 
 /** Adresin tek satırlık hâli. */
@@ -77,12 +85,3 @@ export const has = (key) => {
 
 /** Öznitelik içinde güvenli URL: ham `&` geçerli HTML değildir. */
 export const attrUrl = (v = '') => String(v).replace(/&/g, '&amp;');
-
-export const nav = [
-  { label: 'Ana Sayfa',    href: 'index.html',       tag: 'Giriş' },
-  { label: 'Kurumsal',     href: 'kurumsal.html',    tag: 'Manotek' },
-  { label: 'Uzmanlıklar',  href: 'uzmanliklar.html', tag: 'Disiplinler' },
-  { label: 'Projeler',     href: 'projeler.html',    tag: 'Arşiv' },
-  { label: 'Sektörler',    href: 'sektorler.html',   tag: 'Uygulama alanları' },
-  { label: 'İletişim',     href: 'iletisim.html',    tag: 'Bize ulaşın' }
-];

@@ -96,6 +96,64 @@
               }
             ]
           },
+          {
+            "tag": "div",
+            "attrs": {},
+            "children": [
+              {
+                "tag": "dt",
+                "attrs": {},
+                "children": [
+                  "E-posta"
+                ]
+              },
+              {
+                "tag": "dd",
+                "attrs": {},
+                "children": [
+                  {
+                    "tag": "a",
+                    "attrs": {
+                      "href": "mailto:info@manotekmekanik.com"
+                    },
+                    "children": [
+                      "info@manotekmekanik.com"
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          "\n        ",
+          {
+            "tag": "div",
+            "attrs": {},
+            "children": [
+              {
+                "tag": "dt",
+                "attrs": {},
+                "children": [
+                  "Telefon"
+                ]
+              },
+              {
+                "tag": "dd",
+                "attrs": {},
+                "children": [
+                  {
+                    "tag": "a",
+                    "attrs": {
+                      "href": "tel:+905455024020"
+                    },
+                    "children": [
+                      "+90 545 502 40 20"
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          "\n        ",
           "\n        "
         ]
       },
@@ -125,7 +183,7 @@
             "tag": "li",
             "attrs": {},
             "children": [
-              "İletişim formunu doldurmanız hâlinde: ad soyad, e-posta adresi ve\n            paylaşmayı tercih ederseniz şirket adı."
+              "İletişim formunu doldurmanız hâlinde: ad soyad, e-posta adresi, telefon numarası ve paylaşmayı tercih ederseniz şirket adı."
             ]
           },
           "\n          ",
@@ -208,7 +266,7 @@
         "tag": "p",
         "attrs": {},
         "children": [
-          "Kişisel verileriniz, yalnızca hukuken yetkili kamu kurum ve kuruluşlarına veya\n          talebinizin karşılanması için zorunlu olduğu ölçüde hizmet sağlayıcılara aktarılabilir.\n          Bunun dışında üçüncü kişilerle paylaşılmaz ve satılmaz."
+          "Kişisel verileriniz, yalnızca hukuken yetkili kamu kurum ve kuruluşlarına veya talebinizin karşılanması için zorunlu olduğu ölçüde hizmet sağlayıcılara aktarılabilir. İletişim formu ile gönderdiğiniz bilgiler, FormSubmit (formsubmit.co) e-posta iletim hizmeti aracılığıyla kurumsal e-posta adresimize iletilir; bu hizmetin sunucuları yurt dışında bulunabilir. Bunun dışında üçüncü kişilerle paylaşılmaz ve satılmaz."
         ]
       },
       "\n\n        ",
@@ -337,6 +395,64 @@
               }
             ]
           },
+          {
+            "tag": "div",
+            "attrs": {},
+            "children": [
+              {
+                "tag": "dt",
+                "attrs": {},
+                "children": [
+                  "E-posta"
+                ]
+              },
+              {
+                "tag": "dd",
+                "attrs": {},
+                "children": [
+                  {
+                    "tag": "a",
+                    "attrs": {
+                      "href": "mailto:info@manotekmekanik.com"
+                    },
+                    "children": [
+                      "info@manotekmekanik.com"
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          "\n        ",
+          {
+            "tag": "div",
+            "attrs": {},
+            "children": [
+              {
+                "tag": "dt",
+                "attrs": {},
+                "children": [
+                  "Telefon"
+                ]
+              },
+              {
+                "tag": "dd",
+                "attrs": {},
+                "children": [
+                  {
+                    "tag": "a",
+                    "attrs": {
+                      "href": "tel:+905455024020"
+                    },
+                    "children": [
+                      "+90 545 502 40 20"
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          "\n        ",
           "\n        "
         ]
       },
@@ -388,7 +504,7 @@
                   "İletişim:"
                 ]
               },
-              " e-posta adresi."
+              " e-posta adresi ve telefon numarası."
             ]
           },
           "\n          ",
@@ -510,7 +626,7 @@
         "tag": "p",
         "attrs": {},
         "children": [
-          "Veriler; web sitesindeki iletişim formu ve e-posta gibi kanallar\n          üzerinden, otomatik veya kısmen otomatik yollarla toplanır."
+          "Veriler; web sitesindeki iletişim formu, e-posta, telefon ve WhatsApp gibi kanallar üzerinden, otomatik veya kısmen otomatik yollarla toplanır."
         ]
       },
       "\n\n        ",
@@ -526,7 +642,7 @@
         "tag": "p",
         "attrs": {},
         "children": [
-          "Kişisel verileriniz, Kanun’un 8. maddesi kapsamında yalnızca hukuken yetkili kamu\n          kurum ve kuruluşlarına ve talebinizin karşılanması için zorunlu olduğu ölçüde\n          hizmet sağlayıcılarımıza aktarılabilir. Yurt dışına aktarım yapılması hâlinde\n          Kanun’un 9. maddesindeki şartlara uyulur."
+          "Kişisel verileriniz, Kanun’un 8. maddesi kapsamında yalnızca hukuken yetkili kamu kurum ve kuruluşlarına ve talebinizin karşılanması için zorunlu olduğu ölçüde hizmet sağlayıcılarımıza aktarılabilir. İletişim formu ile gönderdiğiniz bilgiler, FormSubmit (formsubmit.co) e-posta iletim hizmeti aracılığıyla kurumsal e-posta adresimize iletilir; bu hizmetin sunucuları yurt dışında bulunabilir. Yurt dışına aktarım yapılması hâlinde Kanun’un 9. maddesindeki şartlara uyulur."
         ]
       },
       "\n\n        ",
@@ -630,7 +746,7 @@
         "tag": "p",
         "attrs": {},
         "children": [
-          "Haklarınızı kullanmak için taleplerinizi, kimliğinizi tevsik edici bilgilerle\n          birlikte veri sorumlusuna iletebilirsiniz. Başvurular, Kanun’un 13. maddesi\n          uyarınca en geç otuz gün içinde sonuçlandırılır."
+          "Haklarınızı kullanmak için taleplerinizi, kimliğinizi tevsik edici bilgilerle birlikte yazılı olarak yukarıdaki adresimize veya info@manotekmekanik.com adresine e-posta ile iletebilirsiniz. Başvurular, Kanun’un 13. maddesi uyarınca en geç otuz gün içinde sonuçlandırılır."
         ]
       },
       "\n        "
@@ -787,7 +903,7 @@
         "tag": "p",
         "attrs": {},
         "children": [
-          "İletişim formunu göndererek; ad soyad, e-posta adresi ile paylaşmanız hâlinde\n          şirket adı ve mesajınızda yer alan proje bilgilerinin,\n          talebinizin değerlendirilmesi ve size dönüş yapılması amacıyla\n          Manotek Mekanik tarafından işlenmesine rıza göstermiş olursunuz."
+          "İletişim formunu göndererek; ad soyad, e-posta adresi, telefon numarası ile paylaşmanız hâlinde şirket adı ve mesajınızda yer alan proje bilgilerinin, talebinizin değerlendirilmesi ve size dönüş yapılması amacıyla Manotek Mekanik tarafından işlenmesine ve bu amaçla e-posta iletim hizmeti sağlayıcısı aracılığıyla yurt dışında bulunabilecek sunucular üzerinden iletilmesine rıza göstermiş olursunuz."
         ]
       },
       "\n\n        ",

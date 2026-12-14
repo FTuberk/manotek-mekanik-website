@@ -110,3 +110,7 @@ aşağı taşar. Başlık satır maskeleri bu payı dikeyde ve yanlarda kapsar.
 Her sayfa 320–1920 px aralığında satır çakışması, dikey/yatay kırpılma ve
 taşma için otomatik ölçümle denetlendi; sonuç sıfır bulgu.
 Logo alt satırı da Hubot Sans ana hatlarından üretilir (`tools/build-brand.py`).
+
+## İkonlar
+
+- WhatsApp ve telefon ikonları (sağ alttaki hızlı iletişim düğmeleri): [Phosphor Icons](https://phosphoricons.com) `@phosphor-icons/core` 2.1.1, "regular" ağırlık, MIT lisansı. SVG yolları `tools/build.mjs` içine gömülüdür.

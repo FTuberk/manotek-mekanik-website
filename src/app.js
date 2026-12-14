@@ -188,6 +188,19 @@ function form() {
       test: (value) => /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(value.trim()),
       message: "Lütfen geçerli bir e-posta adresi girin.",
     },
+    phone: {
+      // Türkiye ve uluslararası numaralar: boşluk, tire, parantez serbest;
+      // en az 10 rakam (ör. 0545 502 40 20, +90 545 502 40 20).
+      test: (value) => {
+        const digits = value.replace(/\D/g, "");
+        return (
+          /^[+\d\s()-]+$/.test(value.trim()) &&
+          digits.length >= 10 &&
+          digits.length <= 15
+        );
+      },
+      message: "Lütfen geçerli bir telefon numarası girin.",
+    },
     message: {
       test: (value) => value.trim().length >= 12,
       message: "Lütfen proje talebinizi en az 12 karakterle açıklayın.",
@@ -236,9 +249,20 @@ function form() {
       say("Talebiniz gönderilemedi. Lütfen yeniden deneyin.", "error");
       return;
     }
-    const data = new FormData(form);
-    for (const [key, value] of data)
-      if (typeof value === "string") data.set(key, value.trim());
+    const value = (name) => form.elements.namedItem(name).value.trim();
+    // Alan adları e-postada başlık olarak görünür; Türkçe yazılır.
+    const data = {
+      "Ad soyad": value("name"),
+      "E-posta": value("email"),
+      Telefon: value("phone"),
+      Firma: value("company") || "—",
+      Hizmet: value("service") || "—",
+      "Proje bilgileri": value("message"),
+      _subject: `Web sitesi proje talebi: ${value("name")}`,
+      _replyto: value("email"),
+      _template: "table",
+      _captcha: "false",
+    };
     submit.disabled = true;
     form.setAttribute("aria-busy", "true");
     say("Talebiniz gönderiliyor…");
@@ -247,11 +271,18 @@ function form() {
     try {
       const response = await fetch(endpoint, {
         method: "POST",
-        headers: { Accept: "application/json" },
-        body: data,
+        headers: {
+          "Content-Type": "application/json",
+          Accept: "application/json",
+        },
+        body: JSON.stringify(data),
         signal: controller.signal,
       });
-      if (!response.ok) throw new Error("Delivery failed");
+      const result = await response.json().catch(() => ({}));
+      // FormSubmit başarısızlığı (ör. etkinleştirilmemiş adres) 200 ile
+      // döndürebilir: yalnızca açık başarı yanıtı kabul edilir.
+      if (!response.ok || String(result.success) !== "true")
+        throw new Error(result.message || "Delivery failed");
       form.reset();
       Object.keys(fields).forEach((name) =>
         form.elements.namedItem(name).removeAttribute("aria-invalid"),

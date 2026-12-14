@@ -8,11 +8,11 @@ Site statik bir sitedir. Dockerfile önce `npm run build` ile siteyi üretir, so
 
 | Bilgi | Nerede kullanılıyor | Durum |
 | --- | --- | --- |
-| Kurumsal e-posta | İletişim sayfası, alt bilgi, KVKK başvuru kanalı | **Eksik** |
-| Telefon (doğrulanmış) | İletişim, JSON-LD | Kontrol edilmeli |
+| Kurumsal e-posta | İletişim sayfası, alt bilgi, KVKK başvuru kanalı | Tamam: info@manotekmekanik.com |
+| Telefon | İletişim, alt bilgi, WhatsApp/arama düğmeleri, JSON-LD | Tamam: +90 545 502 40 20 |
 | Ticari unvan (ör. "Manotek Mekanik Müh. İnş. San. Tic. Ltd. Şti.") | KVKK metinlerinde veri sorumlusu | **Eksik** |
-| KVKK başvuru kanalı (e-posta veya KEP) | KVKK aydınlatma metni, "Başvuru" bölümü | **Eksik** (yasal olarak gerekli) |
-| İletişim formu servisi | `VITE_CONTACT_FORM_ENDPOINT` | **Eksik**: form şu an "kullanılamıyor" mesajı gösteriyor |
+| KVKK başvuru kanalı | KVKK aydınlatma metni, "Başvuru" bölümü | Tamam: posta adresi + info@ |
+| İletişim formu servisi | FormSubmit → info@ (`company.js`) | Tamam; ilk gönderimde info@ adresine gelen **etkinleştirme e-postası onaylanmalı** |
 | Çalışma saatleri, LinkedIn, posta kodu | İletişim ve JSON-LD | İsteğe bağlı |
 
 Bu bilgiler `src/data/company.js` ve `src/content/legal.json` dosyalarına girilir. Sonra `npm run build` çalıştırılır.
