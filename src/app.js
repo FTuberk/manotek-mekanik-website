@@ -233,6 +233,12 @@ function form() {
         status.hidden = true;
     });
   });
+  // Teslim servisi talebi hemen alır ama onayı geç döndürebilir. Onay gelmeyen
+  // talep "gönderilemedi" sayılmaz; aynı içerik ikinci kez yollanmaz.
+  const SLOW_AFTER = 6000;
+  const GIVE_UP_AFTER = 60000;
+  const unconfirmedText = `Talebiniz gönderildi, ancak teslim onayı henüz gelmedi. Yeniden göndermenize gerek yok; emin olmak isterseniz bizi ${company.phone} numarasından arayabilirsiniz.`;
+  let unconfirmed = "";
   form.addEventListener("submit", async (event) => {
     event.preventDefault();
     if (submit.disabled) return;
@@ -263,11 +269,23 @@ function form() {
       _template: "table",
       _captcha: "false",
     };
+    const body = JSON.stringify(data);
+    if (body === unconfirmed) {
+      say(unconfirmedText);
+      return;
+    }
     submit.disabled = true;
     form.setAttribute("aria-busy", "true");
     say("Talebiniz gönderiliyor…");
     const controller = new AbortController();
-    const timeout = setTimeout(() => controller.abort(), 15000);
+    const slow = setTimeout(
+      () =>
+        say(
+          "Talebiniz iletiliyor. Onayın gelmesi bir dakikayı bulabilir; lütfen sayfayı kapatmayın.",
+        ),
+      SLOW_AFTER,
+    );
+    const timeout = setTimeout(() => controller.abort(), GIVE_UP_AFTER);
     try {
       const response = await fetch(endpoint, {
         method: "POST",
@@ -275,9 +293,14 @@ function form() {
           "Content-Type": "application/json",
           Accept: "application/json",
         },
-        body: JSON.stringify(data),
+        body,
+        // Ziyaretçi sayfadan ayrılsa da gönderim tamamlanır.
+        keepalive: true,
         signal: controller.signal,
       });
+      // 504 / 524: servis talebi aldı, yanıtı ağ geçidinde zaman aşımına uğradı.
+      if (response.status === 504 || response.status === 524)
+        throw new DOMException("No confirmation", "AbortError");
       const result = await response.json().catch(() => ({}));
       // FormSubmit başarısızlığı (ör. etkinleştirilmemiş adres) 200 ile
       // döndürebilir: yalnızca açık başarı yanıtı kabul edilir.
@@ -292,13 +315,17 @@ function form() {
         "success",
       );
     } catch (error) {
-      say(
-        error.name === "AbortError"
-          ? "Bağlantı zaman aşımına uğradı. Lütfen yeniden deneyin."
-          : "Talebiniz gönderilemedi. Lütfen daha sonra yeniden deneyin.",
-        "error",
-      );
+      if (error.name === "AbortError") {
+        unconfirmed = body;
+        say(unconfirmedText);
+      } else {
+        say(
+          `Talebiniz gönderilemedi. Lütfen yeniden deneyin veya bize ${company.phone} numarasından ulaşın.`,
+          "error",
+        );
+      }
     } finally {
+      clearTimeout(slow);
       clearTimeout(timeout);
       submit.disabled = false;
       form.removeAttribute("aria-busy");
